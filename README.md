@@ -105,7 +105,7 @@ Includes relationships, lookup fields, and HR-specific attributes.
 ## ⚙️ Setup Instructions
 
 ### 1. Clone the Repository
-  git clone https://github.com/your-username/In-Out-HRM-System-Salesforce.git
+  git clone https://github.com/Jatin-sharma-06/In-Out-HR-Management-System/
   cd In-Out-HRM-System-Salesforce
 
 2. Authorize Salesforce Org**
