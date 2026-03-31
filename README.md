@@ -9,8 +9,8 @@ This project simulates a real-world organizational workflow where employees log 
 This project is built using the **Salesforce DX (SFDX) structure**, enabling scalable and modular development.
 
 ### 📁 Project Structure
+<p>
 
-'''
 IN-OUT-HR-MANAGEMENT-SYSTEM/ 
 │
 ├── force-app/
@@ -28,8 +28,8 @@ IN-OUT-HR-MANAGEMENT-SYSTEM/
 ├── package.json
 ├── sfdx-project.json
 └── README.md
-'''
 
+</p>
 ## 🧩 Features Implemented
 
 ### 🔹 1. Custom Objects (Schema Design)
