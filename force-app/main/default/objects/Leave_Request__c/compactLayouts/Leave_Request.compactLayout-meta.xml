@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Leave_Request</fullName>
+    <fields>Name</fields>
+    <fields>Start_Date__c</fields>
+    <fields>End_Date__c</fields>
+    <fields>Status__c</fields>
+    <fields>Leave_Type__c</fields>
+    <fields>Employee__c</fields>
+    <label>Leave Request</label>
+</CompactLayout>
